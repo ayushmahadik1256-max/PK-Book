@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBSE Board Books | P.K. Book Store</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="book-loader">
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+        </div>
+        <h2 class="loader-text">P.K. Book Store</h2>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="sticky">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                <div class="logo-text">
+                    <span class="logo-p">P.K.</span>
+                    <span class="logo-sub">Book Store</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="order.html">Bulk Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search products...">
+                </div>
+                <button id="wishlistToggle" class="wishlist-toggle" aria-label="View Wishlist">
+                    <i class="fas fa-heart" aria-hidden="true"></i>
+                    <span id="wishlistCount" class="wishlist-count">0</span>
+                </button>
+                <a href="order.html" class="btn btn-accent btn-shimmer">Order Now</a>
+                <button class="mobile-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="order.html">Bulk Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="animate-on-scroll">CBSE Board Books</h1>
+            <p class="animate-on-scroll">NCERT textbooks and supplementary materials for Class 1st to 12th</p>
+        </div>
+    </header>
+
+    <!-- Category Products Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="category-info-bar animate-on-scroll">
+                <div class="info-item">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Minimum Bulk Order: 30 Sets</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-truck"></i>
+                    <span>Delivery: 4-6 Business Days</span>
+                </div>
+            </div>
+
+            <div id="category-grid" class="product-grid animate-on-scroll">
+                <!-- CBSE Books will be injected here -->
+            </div>
+
+            <div class="text-center mt-50 animate-on-scroll">
+                <a href="order.html" class="btn btn-primary btn-shimmer">Inquire for Bulk Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-p" style="color: var(--primary);">P.K.</span>
+                            <span class="logo-sub">Book Store</span>
+                        </div>
+                    </a>
+                    <p>Maharashtra's trusted wholesale partner since 2012. Quality education materials for every student.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="order.html">Bulk Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="ssc.html">State Board Books</a></li>
+                        <li><a href="cbse.html">CBSE Books</a></li>
+                        <li><a href="stationery.html">School Stationery</a></li>
+                        <li><a href="art.html">Art Supplies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> MIDC Road, Satara</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-user"></i> Owner: Sandip Patil</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 P.K. Book Store. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div id="modalIcon" class="modal-icon">📗</div>
+                    <div id="modalCategory" class="modal-tag">Category</div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Product Title</h2>
+                    <p id="modalGrade" class="modal-grade">Grade Info</p>
+                    
+                    <div class="detail-list">
+                        <div class="detail-item">
+                            <span class="label">Author:</span>
+                            <span id="modalAuthor" class="value">NCERT</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Publisher:</span>
+                            <span id="modalPublisher" class="value">NCERT</span>
+                        </div>
+                    </div>
+
+                    <div id="bookListSection" class="book-list-section" style="display: none;">
+                        <h4>Subject-wise Books</h4>
+                        <div class="book-table-wrapper">
+                            <table class="book-table">
+                                <thead>
+                                    <tr>
+                                        <th>Subject</th>
+                                        <th>Pages</th>
+                                        <th>Price</th>
+                                        <th>Save</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="modalBookList">
+                                    <!-- Books will be injected here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="bulk-pricing">
+                        <h4>Bulk Ordering Info</h4>
+                        <ul id="modalPricing">
+                            <!-- Pricing items -->
+                        </ul>
+                    </div>
+
+                    <div class="calculator-section">
+                        <h4>Quick Price Calculator</h4>
+                        <div class="qty-input-wrapper">
+                            <label for="modalQty">Quantity:</label>
+                            <input type="number" id="modalQty" value="50" min="1">
+                        </div>
+                        <div class="price-display">
+                            <span class="total-label">Estimated Total:</span>
+                            <span id="modalTotal" class="total-amount">₹0</span>
+                        </div>
+                        <p style="font-size: 0.7rem; color: var(--text-light); margin-top: 10px;">*Final pricing confirmed after inquiry</p>
+                    </div>
+
+                    <a href="order.html" class="btn btn-primary btn-block" style="margin-top: 20px;">Place Bulk Inquiry</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .book-list-section {
+            margin: 20px 0;
+            background: rgba(0, 0, 0, 0.02);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+        }
+        .book-list-section h4 {
+            margin-bottom: 10px;
+            color: var(--primary);
+            font-size: 1rem;
+        }
+        .book-table-wrapper {
+            overflow-x: auto;
+        }
+        .book-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .book-table th, .book-table td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .book-table th {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+        .book-table td {
+            color: var(--text);
+        }
+    </style>
+
+    <!-- Wishlist Modal -->
+    <div id="wishlistModal" class="modal-overlay">
+        <div class="modal-content" style="max-width: 500px;">
+            <button class="modal-close wishlist-modal-close"><i class="fas fa-times"></i></button>
+            <div style="padding: 30px;">
+                <h2 style="margin-bottom: 20px; color: var(--text); font-family: var(--font-heading);">My Wishlist</h2>
+                <div id="wishlistItems" class="wishlist-items">
+                    <!-- Wishlist items injected via JS -->
+                </div>
+                <div id="emptyWishlist" class="empty-wishlist">
+                    <i class="fas fa-heart-broken" style="font-size: 3rem; margin-bottom: 15px; opacity: 0.3;"></i>
+                    <p>Your wishlist is empty</p>
+                </div>
+                <div style="margin-top: 30px;">
+                    <a href="order.html" class="btn btn-primary btn-block">Inquire for All Items</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cbseBooks = [
+                { 
+                    id: 201, 
+                    name: "Class 1st NCERT Kit", 
+                    pages: 500, 
+                    price: "₹600", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse1/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-01", 
+                    grade: "Class 1st", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths (Math-Magic)", pages: 160, author: "NCERT", price: "₹150" },
+                        { subject: "English (Marigold)", pages: 140, author: "NCERT", price: "₹140" },
+                        { subject: "Hindi (Rimjhim)", pages: 150, author: "NCERT", price: "₹150" },
+                        { subject: "Raindrops", pages: 50, author: "NCERT", price: "₹60" }
+                    ]
+                },
+                { 
+                    id: 202, 
+                    name: "Class 2nd NCERT Kit", 
+                    pages: 550, 
+                    price: "₹650", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse2/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-02", 
+                    grade: "Class 2nd", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths (Math-Magic)", pages: 170, author: "NCERT", price: "₹160" },
+                        { subject: "English (Marigold)", pages: 150, author: "NCERT", price: "₹150" },
+                        { subject: "Hindi (Rimjhim)", pages: 160, author: "NCERT", price: "₹160" },
+                        { subject: "Raindrops", pages: 70, author: "NCERT", price: "₹80" }
+                    ]
+                },
+                { 
+                    id: 203, 
+                    name: "Class 3rd NCERT Kit", 
+                    pages: 600, 
+                    price: "₹700", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse3/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-03", 
+                    grade: "Class 3rd", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 180, author: "NCERT", price: "₹180" },
+                        { subject: "English", pages: 160, author: "NCERT", price: "₹160" },
+                        { subject: "Hindi", pages: 170, author: "NCERT", price: "₹170" },
+                        { subject: "EVS (Looking Around)", pages: 190, author: "NCERT", price: "₹190" }
+                    ]
+                },
+                { 
+                    id: 204, 
+                    name: "Class 4th NCERT Kit", 
+                    pages: 650, 
+                    price: "₹750", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse4/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-04", 
+                    grade: "Class 4th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 200, author: "NCERT", price: "₹200" },
+                        { subject: "English", pages: 180, author: "NCERT", price: "₹180" },
+                        { subject: "Hindi", pages: 190, author: "NCERT", price: "₹190" },
+                        { subject: "EVS", pages: 210, author: "NCERT", price: "₹210" }
+                    ]
+                },
+                { 
+                    id: 205, 
+                    name: "Class 5th NCERT Kit", 
+                    pages: 700, 
+                    price: "₹800", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse5/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-05", 
+                    grade: "Class 5th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 220, author: "NCERT", price: "₹220" },
+                        { subject: "English", pages: 200, author: "NCERT", price: "₹200" },
+                        { subject: "Hindi", pages: 210, author: "NCERT", price: "₹210" },
+                        { subject: "EVS", pages: 230, author: "NCERT", price: "₹230" }
+                    ]
+                },
+                { 
+                    id: 206, 
+                    name: "Class 6th NCERT Kit", 
+                    pages: 800, 
+                    price: "₹900", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse6/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-06", 
+                    grade: "Class 6th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 250, author: "NCERT", price: "₹250" },
+                        { subject: "Science", pages: 230, author: "NCERT", price: "₹230" },
+                        { subject: "English (Honeysuckle)", pages: 180, author: "NCERT", price: "₹180" },
+                        { subject: "History", pages: 160, author: "NCERT", price: "₹160" },
+                        { subject: "Geography", pages: 150, author: "NCERT", price: "₹150" },
+                        { subject: "Civics", pages: 140, author: "NCERT", price: "₹140" }
+                    ]
+                },
+                { 
+                    id: 207, 
+                    name: "Class 7th NCERT Kit", 
+                    pages: 850, 
+                    price: "₹950", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse7/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-07", 
+                    grade: "Class 7th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 260, author: "NCERT", price: "₹260" },
+                        { subject: "Science", pages: 240, author: "NCERT", price: "₹240" },
+                        { subject: "English", pages: 190, author: "NCERT", price: "₹190" },
+                        { subject: "History", pages: 170, author: "NCERT", price: "₹170" },
+                        { subject: "Geography", pages: 160, author: "NCERT", price: "₹160" },
+                        { subject: "Civics", pages: 150, author: "NCERT", price: "₹150" }
+                    ]
+                },
+                { 
+                    id: 208, 
+                    name: "Class 8th NCERT Kit", 
+                    pages: 900, 
+                    price: "₹1000", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse8/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-08", 
+                    grade: "Class 8th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 280, author: "NCERT", price: "₹280" },
+                        { subject: "Science", pages: 260, author: "NCERT", price: "₹260" },
+                        { subject: "English", pages: 200, author: "NCERT", price: "₹200" },
+                        { subject: "History", pages: 190, author: "NCERT", price: "₹190" },
+                        { subject: "Geography", pages: 180, author: "NCERT", price: "₹180" },
+                        { subject: "Civics", pages: 170, author: "NCERT", price: "₹170" }
+                    ]
+                },
+                { 
+                    id: 209, 
+                    name: "Class 9th NCERT Kit", 
+                    pages: 1100, 
+                    price: "₹1200", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse9/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-09", 
+                    grade: "Class 9th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 320, author: "NCERT", price: "₹320" },
+                        { subject: "Science", pages: 300, author: "NCERT", price: "₹300" },
+                        { subject: "English", pages: 220, author: "NCERT", price: "₹220" },
+                        { subject: "History", pages: 210, author: "NCERT", price: "₹210" },
+                        { subject: "Geography", pages: 200, author: "NCERT", price: "₹200" },
+                        { subject: "Civics", pages: 190, author: "NCERT", price: "₹190" },
+                        { subject: "Economics", pages: 150, author: "NCERT", price: "₹150" }
+                    ]
+                },
+                { 
+                    id: 210, 
+                    name: "Class 10th NCERT Kit", 
+                    pages: 1200, 
+                    price: "₹1350", 
+                    icon: "📗", 
+                    image: "https://picsum.photos/seed/cbse10/800/600",
+                    category: "cbse", 
+                    author: "NCERT Panel", 
+                    publisher: "NCERT", 
+                    isbn: "CBSE-10", 
+                    grade: "Class 10th", 
+                    pricing: [{qty: "30+ Kits", discount: "15% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 350, author: "NCERT", price: "₹350" },
+                        { subject: "Science", pages: 330, author: "NCERT", price: "₹330" },
+                        { subject: "English", pages: 240, author: "NCERT", price: "₹240" },
+                        { subject: "History", pages: 230, author: "NCERT", price: "₹230" },
+                        { subject: "Geography", pages: 220, author: "NCERT", price: "₹220" },
+                        { subject: "Civics", pages: 210, author: "NCERT", price: "₹210" },
+                        { subject: "Economics", pages: 170, author: "NCERT", price: "₹170" }
+                    ]
+                },
+                { 
+                    id: 211, 
+                    name: "Science Lab Manuals", 
+                    pages: 200, 
+                    price: "Starting ₹120", 
+                    icon: "🧪", 
+                    image: "https://picsum.photos/seed/labmanual/800/600",
+                    category: "cbse", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "CBSE-LAB", 
+                    grade: "Class 9th-12th", 
+                    pricing: [{qty: "50+ Manuals", discount: "25% Off"}],
+                    books: [
+                        { subject: "Laxmi Publications", pages: 220, author: "Comprehensive", price: "₹180" },
+                        { subject: "Full Marks", pages: 200, author: "Lab Skills", price: "₹160" },
+                        { subject: "Evergreen", pages: 210, author: "Candide", price: "₹175" },
+                        { subject: "Arihant", pages: 190, author: "Laboratory", price: "₹150" },
+                        { subject: "Oswaal", pages: 180, author: "Lab Manual", price: "₹140" },
+                        { subject: "Rachna Sagar", pages: 230, author: "Together With", price: "₹190" },
+                        { subject: "S. Chand", pages: 240, author: "Lakhmir Singh", price: "₹200" },
+                        { subject: "APC Books", pages: 215, author: "Arya", price: "₹170" },
+                        { subject: "Saraswati House", pages: 205, author: "Lab Manual", price: "₹165" },
+                        { subject: "Golden", pages: 195, author: "New Age", price: "₹155" }
+                    ]
+                }
+            ];
+            window.allCategoryProducts = cbseBooks;
+
+            const grid = document.getElementById('category-grid');
+            const productModal = document.getElementById('productModal');
+            const modalClose = document.querySelector('.modal-close');
+
+            function openCbseModal(book) {
+                if (!productModal) return;
+                
+                document.getElementById('modalIcon').innerText = book.icon;
+                document.getElementById('modalCategory').innerText = "CBSE Board";
+                document.getElementById('modalTitle').innerText = book.name;
+                document.getElementById('modalAuthor').innerText = book.author;
+                document.getElementById('modalPublisher').innerText = book.publisher;
+                document.getElementById('modalGrade').innerText = book.grade;
+                
+                // Handle Book List
+                const bookListSection = document.getElementById('bookListSection');
+                const modalBookList = document.getElementById('modalBookList');
+                
+                if (book.books && book.books.length > 0) {
+                    bookListSection.style.display = 'block';
+                    modalBookList.innerHTML = '';
+                    book.books.forEach((item, index) => {
+                        const tr = document.createElement('tr');
+                        const subItemId = `${book.id}-sub-${index}`;
+                        const isSubWishlisted = window.wishlist ? window.wishlist.includes(subItemId) : false;
+                        tr.innerHTML = `
+                            <td>${item.subject}</td>
+                            <td>${item.pages}</td>
+                            <td>${item.price}</td>
+                            <td>
+                                <button class="wishlist-btn-small ${isSubWishlisted ? 'active' : ''}" data-id="${subItemId}" onclick="event.stopPropagation(); window.toggleWishlist('${subItemId}', {name: '${item.subject} (${book.name})', category: 'cbse', image: ''})">
+                                    <i class="${isSubWishlisted ? 'fas' : 'far'} fa-heart"></i>
+                                </button>
+                            </td>
+                        `;
+                        modalBookList.appendChild(tr);
+                    });
+                } else {
+                    bookListSection.style.display = 'none';
+                }
+
+                const pricingList = document.getElementById('modalPricing');
+                pricingList.innerHTML = '';
+                
+                // Normalize pricing for calculator
+                let normalizedPricing = [];
+                if (book.pricing && book.pricing.length > 0) {
+                    book.pricing.forEach(p => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<span>${p.qty}:</span> <strong>${p.discount}</strong>`;
+                        pricingList.appendChild(li);
+                        
+                        // Try to parse for calculator
+                        const qty = parseInt(p.qty) || 50;
+                        const discount = parseInt(p.discount) || 25;
+                        normalizedPricing.push({ qty, discount });
+                    });
+                } else {
+                    // Default pricing if missing
+                    normalizedPricing = [{ qty: 50, discount: 25 }, { qty: 200, discount: 35 }, { qty: 500, discount: 45 }];
+                    normalizedPricing.forEach(p => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<span>${p.qty}+ Sets:</span> <strong>${p.discount}% Off</strong>`;
+                        pricingList.appendChild(li);
+                    });
+                }
+
+                if (window.initModalCalculator) {
+                    const calcData = {
+                        ...book,
+                        basePrice: parseInt(book.price.toString().replace('₹', '')) || 1500,
+                        pricing: normalizedPricing
+                    };
+                    window.initModalCalculator(calcData);
+                }
+
+                productModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            if (modalClose) {
+                modalClose.addEventListener('click', () => {
+                    productModal.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            }
+
+            function renderCbseBooks(searchQuery = '') {
+                if (!grid) return;
+                grid.innerHTML = '';
+                
+                let filtered = cbseBooks;
+                if (searchQuery) {
+                    const query = searchQuery.toLowerCase();
+                    filtered = cbseBooks.filter(book => 
+                        book.name.toLowerCase().includes(query) || 
+                        book.grade.toLowerCase().includes(query)
+                    );
+                }
+
+                filtered.forEach(book => {
+                    const card = document.createElement('div');
+                    card.className = 'product-card';
+                    const isWishlisted = window.wishlist ? window.wishlist.includes(book.id) : false;
+                    card.innerHTML = `
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <button class="wishlist-btn ${isWishlisted ? 'active' : ''}" data-id="${book.id}">
+                                    <i class="${isWishlisted ? 'fas' : 'far'} fa-heart"></i>
+                                </button>
+                                <div class="icon">${book.icon}</div>
+                                <span class="category">CBSE Board</span>
+                                <h4>${book.name}</h4>
+                                <p>${book.pages} Pages | ${book.price}</p>
+                                <div class="click-hint">Click for Details</div>
+                            </div>
+                            <div class="card-back">
+                                <h4>Bulk Details</h4>
+                                <p>Full NCERT set for ${book.grade}</p>
+                                <div class="bulk-info">Min 30 Sets</div>
+                                <p style="margin-top: 20px; font-size: 0.8rem;">*Wholesale Price: Call Us</p>
+                            </div>
+                        </div>
+                    `;
+                    card.addEventListener('click', (e) => {
+                        if (e.target.closest('.wishlist-btn')) {
+                            if (window.toggleWishlist) window.toggleWishlist(book.id);
+                            return;
+                        }
+                        openCbseModal(book);
+                    });
+                    grid.appendChild(card);
+                });
+            }
+
+            // Listen for search event from script.js
+            window.addEventListener('pk-search', (e) => {
+                renderCbseBooks(e.detail);
+            });
+
+            // Initial render
+            renderCbseBooks();
+        });
+    </script>
+</body>
+</html>

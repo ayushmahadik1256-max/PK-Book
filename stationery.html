@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Stationery | P.K. Book Store</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="book-loader">
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+        </div>
+        <h2 class="loader-text">P.K. Book Store</h2>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="sticky">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                <div class="logo-text">
+                    <span class="logo-p">P.K.</span>
+                    <span class="logo-sub">Book Store</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="order.html">Bulk Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search products...">
+                </div>
+                <button id="wishlistToggle" class="wishlist-toggle" aria-label="View Wishlist">
+                    <i class="fas fa-heart" aria-hidden="true"></i>
+                    <span id="wishlistCount" class="wishlist-count">0</span>
+                </button>
+                <a href="order.html" class="btn btn-accent btn-shimmer">Order Now</a>
+                <button class="mobile-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="order.html">Bulk Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="animate-on-scroll">School Stationery</h1>
+            <p class="animate-on-scroll">Premium quality pens, pencils, notebooks, and more at wholesale rates</p>
+        </div>
+    </header>
+
+    <!-- Category Products Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="category-info-bar animate-on-scroll">
+                <div class="info-item">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Minimum Bulk Order: Varies by product</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-truck"></i>
+                    <span>Delivery: 2-4 Business Days</span>
+                </div>
+            </div>
+
+            <div id="category-grid" class="product-grid animate-on-scroll">
+                <!-- Stationery will be injected here -->
+            </div>
+
+            <div class="text-center mt-50 animate-on-scroll">
+                <a href="order.html" class="btn btn-primary btn-shimmer">Inquire for Bulk Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-p" style="color: var(--primary);">P.K.</span>
+                            <span class="logo-sub">Book Store</span>
+                        </div>
+                    </a>
+                    <p>Maharashtra's trusted wholesale partner since 2012. Quality education materials for every student.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="order.html">Bulk Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="ssc.html">State Board Books</a></li>
+                        <li><a href="cbse.html">CBSE Books</a></li>
+                        <li><a href="stationery.html">School Stationery</a></li>
+                        <li><a href="art.html">Art Supplies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> MIDC Road, Satara</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-user"></i> Owner: Sandip Patil</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 P.K. Book Store. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div id="modalIcon" class="modal-icon">🖊️</div>
+                    <div id="modalCategory" class="modal-tag">Category</div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Product Title</h2>
+                    <p id="modalGrade" class="modal-grade">Grade Info</p>
+                    
+                    <div class="detail-list">
+                        <div class="detail-item">
+                            <span class="label">Brand:</span>
+                            <span id="modalAuthor" class="value">P.K. Signature</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Manufacturer:</span>
+                            <span id="modalPublisher" class="value">P.K. Mfg</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Product Code:</span>
+                            <span id="modalIsbn" class="value">STAT-001</span>
+                        </div>
+                    </div>
+
+                    <div id="brandListSection" class="brand-list-section" style="display: none; margin-top: 20px;">
+                        <h4>Available Brands & Prices</h4>
+                        <div class="brand-table-wrapper">
+                            <table class="brand-table">
+                                <thead>
+                                    <tr>
+                                        <th>Brand</th>
+                                        <th>Price</th>
+                                        <th>Save</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="modalBrandList">
+                                    <!-- Brands will be injected here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="bulk-pricing">
+                        <h4>Bulk Ordering Info</h4>
+                        <ul id="modalPricing">
+                            <!-- Pricing items -->
+                        </ul>
+                    </div>
+
+                    <div class="calculator-section">
+                        <h4>Quick Price Calculator</h4>
+                        <div class="qty-input-wrapper">
+                            <label for="modalQty">Quantity:</label>
+                            <input type="number" id="modalQty" value="50" min="1">
+                        </div>
+                        <div class="price-display">
+                            <span class="total-label">Estimated Total:</span>
+                            <span id="modalTotal" class="total-amount">₹0</span>
+                        </div>
+                        <p style="font-size: 0.7rem; color: var(--text-light); margin-top: 10px;">*Final pricing confirmed after inquiry</p>
+                    </div>
+
+                    <a href="order.html" class="btn btn-primary btn-block" style="margin-top: 20px;">Place Bulk Inquiry</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .brand-list-section {
+            background: rgba(0, 0, 0, 0.02);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+        }
+        .brand-list-section h4 {
+            margin-bottom: 10px;
+            color: var(--primary);
+            font-size: 1rem;
+        }
+        .brand-table-wrapper {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        .brand-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+        }
+        .brand-table th, .brand-table td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .brand-table th {
+            color: var(--text-light);
+            position: sticky;
+            top: 0;
+            background: var(--white);
+        }
+        .brand-table td {
+            color: var(--text);
+        }
+    </style>
+
+    <!-- Wishlist Modal -->
+    <div id="wishlistModal" class="modal-overlay">
+        <div class="modal-content" style="max-width: 500px;">
+            <button class="modal-close wishlist-modal-close"><i class="fas fa-times"></i></button>
+            <div style="padding: 30px;">
+                <h2 style="margin-bottom: 20px; color: var(--text); font-family: var(--font-heading);">My Wishlist</h2>
+                <div id="wishlistItems" class="wishlist-items">
+                    <!-- Wishlist items injected via JS -->
+                </div>
+                <div id="emptyWishlist" class="empty-wishlist">
+                    <i class="fas fa-heart-broken" style="font-size: 3rem; margin-bottom: 15px; opacity: 0.3;"></i>
+                    <p>Your wishlist is empty</p>
+                </div>
+                <div style="margin-top: 30px;">
+                    <a href="order.html" class="btn btn-primary btn-block">Inquire for All Items</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const stationery = [
+                { 
+                    id: 301, 
+                    name: "Premium Ball Pen Box", 
+                    price: "Starting ₹250/box", 
+                    icon: "🖊️", 
+                    image: "https://picsum.photos/seed/pen/800/600",
+                    category: "stationery", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "STAT-01", 
+                    grade: "All Grades", 
+                    pricing: [{qty: "50+ Boxes", discount: "20% Off"}],
+                    brands: [
+                        { name: "Cello Gripper", price: "₹250/box" },
+                        { name: "Reynolds 045", price: "₹240/box" },
+                        { name: "Lexi 5N", price: "₹220/box" },
+                        { name: "Uniball Eye", price: "₹850/box" },
+                        { name: "Pentel Energel", price: "₹750/box" },
+                        { name: "Parker Vector", price: "₹1200/box" },
+                        { name: "Flair Writometer", price: "₹300/box" },
+                        { name: "Linc Glycer", price: "₹210/box" },
+                        { name: "Montex Mega", price: "₹280/box" },
+                        { name: "Rorito Maxtron", price: "₹350/box" }
+                    ]
+                },
+                { 
+                    id: 302, 
+                    name: "HB Pencil Box (12)", 
+                    price: "Starting ₹60/box", 
+                    icon: "✏️", 
+                    image: "https://picsum.photos/seed/pencil/800/600",
+                    category: "stationery", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "STAT-02", 
+                    grade: "All Grades", 
+                    pricing: [{qty: "100+ Boxes", discount: "25% Off"}],
+                    brands: [
+                        { name: "Apsara Platinum", price: "₹60/box" },
+                        { name: "Nataraj 621", price: "₹50/box" },
+                        { name: "Faber-Castell Tri-Grip", price: "₹70/box" },
+                        { name: "Staedtler Noris", price: "₹150/box" },
+                        { name: "Camlin Supreme", price: "₹55/box" },
+                        { name: "Doms X1", price: "₹65/box" },
+                        { name: "Maped Black'Peps", price: "₹80/box" },
+                        { name: "Pentel Graphgear", price: "₹450/box" },
+                        { name: "Uni-ball Kuru Toga", price: "₹550/box" },
+                        { name: "Rotring Tikky", price: "₹350/box" }
+                    ]
+                },
+                { 
+                    id: 303, 
+                    name: "A4 Notebook (200pg)", 
+                    price: "Starting ₹45/pc", 
+                    icon: "📓", 
+                    image: "https://picsum.photos/seed/notebook/800/600",
+                    category: "stationery", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "STAT-03", 
+                    grade: "All Grades", 
+                    pricing: [{qty: "200+ Pcs", discount: "30% Off"}],
+                    brands: [
+                        { name: "Classmate Pulse", price: "₹65/pc" },
+                        { name: "Navneet Youva", price: "₹55/pc" },
+                        { name: "Sundaram", price: "₹45/pc" },
+                        { name: "Target Publications", price: "₹50/pc" },
+                        { name: "Nataraj", price: "₹40/pc" },
+                        { name: "Cello", price: "₹48/pc" },
+                        { name: "Luxor", price: "₹60/pc" },
+                        { name: "Bilt Matrix", price: "₹75/pc" },
+                        { name: "Papergrid", price: "₹70/pc" },
+                        { name: "Doms", price: "₹42/pc" }
+                    ]
+                },
+                { 
+                    id: 304, 
+                    name: "Geometry Box Set", 
+                    price: "Starting ₹120/set", 
+                    icon: "📐", 
+                    image: "https://picsum.photos/seed/geometry/800/600",
+                    category: "stationery", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "STAT-04", 
+                    grade: "Std 5th+", 
+                    pricing: [{qty: "50+ Sets", discount: "20% Off"}],
+                    brands: [
+                        { name: "Camlin Scholar", price: "₹120/set" },
+                        { name: "Faber-Castell", price: "₹150/set" },
+                        { name: "Apsara", price: "₹110/set" },
+                        { name: "Nataraj", price: "₹100/set" },
+                        { name: "Maped Study", price: "₹180/set" },
+                        { name: "Staedtler", price: "₹350/set" },
+                        { name: "Doms", price: "₹115/set" },
+                        { name: "Classmate Victor", price: "₹140/set" },
+                        { name: "Luxor", price: "₹130/set" },
+                        { name: "Omega", price: "₹90/set" }
+                    ]
+                },
+                { 
+                    id: 305, 
+                    name: "Eraser & Sharpener Pack", 
+                    price: "₹150/pack", 
+                    icon: "🧼", 
+                    image: "https://picsum.photos/seed/eraser/800/600",
+                    category: "stationery", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "STAT-05", 
+                    grade: "All Grades", 
+                    pricing: [{qty: "50+ Packs", discount: "15% Off"}],
+                    brands: [
+                        { name: "Apsara Non-Dust", price: "₹150/pack" },
+                        { name: "Nataraj 621", price: "₹120/pack" },
+                        { name: "Faber-Castell", price: "₹180/pack" },
+                        { name: "Camlin", price: "₹140/pack" },
+                        { name: "Doms", price: "₹130/pack" },
+                        { name: "Maped", price: "₹200/pack" },
+                        { name: "Staedtler", price: "₹300/pack" },
+                        { name: "Pentel", price: "₹250/pack" },
+                        { name: "Uni-ball", price: "₹280/pack" },
+                        { name: "Cello", price: "₹145/pack" }
+                    ]
+                },
+                { 
+                    id: 306, 
+                    name: "Exam Pad (Acrylic)", 
+                    price: "₹80/pc", 
+                    icon: "📋", 
+                    image: "https://picsum.photos/seed/exampad/800/600",
+                    category: "stationery", 
+                    author: "Multiple Brands", 
+                    publisher: "Various", 
+                    isbn: "STAT-06", 
+                    grade: "All Grades", 
+                    pricing: [{qty: "100+ Pcs", discount: "25% Off"}],
+                    brands: [
+                        { name: "P.K. Select", price: "₹80/pc" },
+                        { name: "Navneet", price: "₹120/pc" },
+                        { name: "Classmate", price: "₹150/pc" },
+                        { name: "Cello", price: "₹95/pc" },
+                        { name: "Doms", price: "₹85/pc" },
+                        { name: "Omega", price: "₹75/pc" },
+                        { name: "Luxor", price: "₹110/pc" },
+                        { name: "Camlin", price: "₹100/pc" },
+                        { name: "Faber-Castell", price: "₹140/pc" },
+                        { name: "Local Premium", price: "₹65/pc" }
+                    ]
+                }
+            ];
+            window.allCategoryProducts = stationery;
+
+            const grid = document.getElementById('category-grid');
+            const productModal = document.getElementById('productModal');
+            const modalClose = document.querySelector('.modal-close');
+
+            function openStationeryModal(item) {
+                if (!productModal) return;
+                
+                document.getElementById('modalIcon').innerText = item.icon;
+                document.getElementById('modalCategory').innerText = "Stationery";
+                document.getElementById('modalTitle').innerText = item.name;
+                document.getElementById('modalAuthor').innerText = item.author;
+                document.getElementById('modalPublisher').innerText = item.publisher;
+                document.getElementById('modalGrade').innerText = item.grade;
+                
+                // Handle Brand List
+                const brandListSection = document.getElementById('brandListSection');
+                const modalBrandList = document.getElementById('modalBrandList');
+                
+                if (item.brands && item.brands.length > 0) {
+                    brandListSection.style.display = 'block';
+                    modalBrandList.innerHTML = '';
+                    item.brands.forEach((brand, index) => {
+                        const tr = document.createElement('tr');
+                        const subItemId = `${item.id}-sub-${index}`;
+                        const isSubWishlisted = window.wishlist ? window.wishlist.includes(subItemId) : false;
+                        tr.innerHTML = `
+                            <td>${brand.name}</td>
+                            <td>${brand.price}</td>
+                            <td>
+                                <button class="wishlist-btn-small ${isSubWishlisted ? 'active' : ''}" data-id="${subItemId}" onclick="event.stopPropagation(); window.toggleWishlist('${subItemId}', {name: '${brand.name} (${item.name})', category: 'stationery', image: ''})">
+                                    <i class="${isSubWishlisted ? 'fas' : 'far'} fa-heart"></i>
+                                </button>
+                            </td>
+                        `;
+                        modalBrandList.appendChild(tr);
+                    });
+                } else {
+                    brandListSection.style.display = 'none';
+                }
+
+                const pricingList = document.getElementById('modalPricing');
+                pricingList.innerHTML = '';
+                
+                // Normalize pricing for calculator
+                let normalizedPricing = [];
+                if (item.pricing && item.pricing.length > 0) {
+                    item.pricing.forEach(p => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<span>${p.qty}:</span> <strong>${p.discount}</strong>`;
+                        pricingList.appendChild(li);
+                        
+                        // Try to parse for calculator
+                        const qty = parseInt(p.qty) || 100;
+                        const discount = parseInt(p.discount) || 20;
+                        normalizedPricing.push({ qty, discount });
+                    });
+                } else {
+                    // Default pricing if missing
+                    normalizedPricing = [{ qty: 100, discount: 20 }, { qty: 500, discount: 30 }, { qty: 1000, discount: 40 }];
+                    normalizedPricing.forEach(p => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<span>${p.qty}+ Units:</span> <strong>${p.discount}% Off</strong>`;
+                        pricingList.appendChild(li);
+                    });
+                }
+
+                if (window.initModalCalculator) {
+                    const calcData = {
+                        ...item,
+                        basePrice: parseInt(item.basePrice) || 50,
+                        pricing: normalizedPricing
+                    };
+                    window.initModalCalculator(calcData);
+                }
+
+                productModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            if (modalClose) {
+                modalClose.addEventListener('click', () => {
+                    productModal.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            }
+
+            function renderStationery(searchQuery = '') {
+                if (!grid) return;
+                grid.innerHTML = '';
+                
+                let filtered = stationery;
+                if (searchQuery) {
+                    const query = searchQuery.toLowerCase();
+                    filtered = stationery.filter(item => 
+                        item.name.toLowerCase().includes(query) || 
+                        item.category.toLowerCase().includes(query)
+                    );
+                }
+
+                filtered.forEach(item => {
+                    const card = document.createElement('div');
+                    card.className = 'product-card';
+                    const isWishlisted = window.wishlist ? window.wishlist.includes(item.id) : false;
+                    card.innerHTML = `
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <button class="wishlist-btn ${isWishlisted ? 'active' : ''}" data-id="${item.id}">
+                                    <i class="${isWishlisted ? 'fas' : 'far'} fa-heart"></i>
+                                </button>
+                                <div class="icon">${item.icon}</div>
+                                <span class="category">Stationery</span>
+                                <h4>${item.name}</h4>
+                                <p>${item.price}</p>
+                                <div class="click-hint">Click for Details</div>
+                            </div>
+                            <div class="card-back">
+                                <h4>Bulk Details</h4>
+                                <p>${item.name} wholesale pack</p>
+                                <div class="bulk-info">Bulk Discounts Avail.</div>
+                                <p style="margin-top: 20px; font-size: 0.8rem;">*Wholesale Price: Call Us</p>
+                            </div>
+                        </div>
+                    `;
+                    card.addEventListener('click', (e) => {
+                        if (e.target.closest('.wishlist-btn')) {
+                            if (window.toggleWishlist) window.toggleWishlist(item.id);
+                            return;
+                        }
+                        openStationeryModal(item);
+                    });
+                    grid.appendChild(card);
+                });
+            }
+
+            // Listen for search event from script.js
+            window.addEventListener('pk-search', (e) => {
+                renderStationery(e.detail);
+            });
+
+            // Initial render
+            renderStationery();
+        });
+    </script>
+</body>
+</html>

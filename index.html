@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P.K. Book Store | Wholesale Book & Stationery Partner</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="book-loader">
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+        </div>
+        <h2 class="loader-text">P.K. Book Store</h2>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                <div class="logo-text">
+                    <span class="logo-p">P.K.</span>
+                    <span class="logo-sub">Book Store</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="order.html">Bulk Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search products...">
+                </div>
+                <button id="wishlistToggle" class="wishlist-toggle" aria-label="View Wishlist">
+                    <i class="fas fa-heart" aria-hidden="true"></i>
+                    <span id="wishlistCount" class="wishlist-count">0</span>
+                </button>
+                <a href="order.html" class="btn btn-accent btn-shimmer">Order Now</a>
+                <button class="mobile-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="order.html">Bulk Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <video autoplay muted loop playsinline class="hero-bg-video">
+                <source src="whisk_ctohr.mp4" type="video/mp4">
+                <!-- Fallback in case local video is missing -->
+                <source src="C:\Users\Administrator\Downloads\Whisk_edzidzn4emzkjdm50inmvtytyjywqtl1uzmm1cn.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <div class="hero-content container">
+            <div class="hero-text animate-on-scroll">
+                <div class="badge">10+ Years of Trust</div>
+                <h1>Maharashtra's Trusted <br><span>Wholesale Book Partner</span></h1>
+                <p>Supplying quality education materials and premium stationery to 30+ stores across Maharashtra since 2012.</p>
+                <div class="hero-btns">
+                    <a href="order.html" class="btn btn-primary btn-shimmer">Place Bulk Order</a>
+                    <a href="#products" class="btn btn-outline">Explore Catalog</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2>Our Legacy of Education</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <h3>Empowering Satara's Knowledge Ecosystem</h3>
+                    <p>Founded by <strong>Sandip Patil</strong> in 2012, P.K. Book Store has grown from a local distributor to a regional wholesale powerhouse. Located in the heart of Satara, we understand the pulse of Maharashtra's educational needs.</p>
+                    <p>Our commitment goes beyond just selling books; we ensure that every retail partner receives the latest curriculum materials on time, enabling thousands of students to achieve their dreams.</p>
+                    
+                    <div class="counters">
+                        <div class="counter-item">
+                            <span class="count" data-target="10">0</span><span class="plus">+</span>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="counter-item">
+                            <span class="count" data-target="30">0</span><span class="plus">+</span>
+                            <p>Stores Supplied</p>
+                        </div>
+                        <div class="counter-item">
+                            <span class="count" data-target="10000">0</span><span class="plus">+</span>
+                            <p>Customers Served</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-timeline animate-on-scroll">
+                    <div class="timeline-item">
+                        <div class="time-dot"></div>
+                        <div class="time-content">
+                            <h4>2012</h4>
+                            <p>The Journey Begins: P.K. Book Store established in Satara.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-dot"></div>
+                        <div class="time-content">
+                            <h4>2017</h4>
+                            <p>Expansion: Reached 15+ retail partners across the district.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time-dot"></div>
+                        <div class="time-content">
+                            <h4>Today</h4>
+                            <p>Market Leader: Satara's premier wholesale destination for books & stationery.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2>Partner Testimonials</h2>
+                <p>What our retail partners say about us</p>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"P.K. Book Store has been our primary supplier for 5 years. Their reliability and competitive pricing have helped us grow our retail business significantly in Satara."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">RP</div>
+                        <div class="author-info">
+                            <h4>Rajesh Patil</h4>
+                            <p>Patil Book Center, Karad</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"The range of stationery and the prompt delivery of State Board books is unmatched. Sandip and his team are true professionals in the wholesale market."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">SM</div>
+                        <div class="author-info">
+                            <h4>Sunita Mane</h4>
+                            <p>Mane Stationery, Wai</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"We never have to worry about stock during the peak school season. Their priority delivery service is a lifesaver for our school supply contracts."</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">AK</div>
+                        <div class="author-info">
+                            <h4>Amit Kulkarni</h4>
+                            <p>Kulkarni & Sons, Phaltan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2>Wholesale Catalog</h2>
+                <p>Bulk supplies for schools, colleges, and retail stores</p>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="filter-container animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="maha-board">State Board</button>
+                <button class="filter-btn" data-filter="cbse">CBSE</button>
+                <button class="filter-btn" data-filter="stationery">Stationery</button>
+                <button class="filter-btn" data-filter="art">Art & Craft</button>
+            </div>
+
+            <div id="product-grid" class="product-grid animate-on-scroll">
+                <!-- Products injected via JS -->
+            </div>
+            
+            <div class="text-center mt-50 animate-on-scroll">
+                <a href="order.html" class="btn btn-primary btn-shimmer">Inquire for Bulk Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-p" style="color: var(--primary);">P.K.</span>
+                            <span class="logo-sub">Book Store</span>
+                        </div>
+                    </a>
+                    <p>Maharashtra's trusted wholesale partner since 2012. Quality education materials for every student.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="order.html">Bulk Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="ssc.html">State Board Books</a></li>
+                        <li><a href="cbse.html">CBSE Books</a></li>
+                        <li><a href="stationery.html">School Stationery</a></li>
+                        <li><a href="art.html">Art Supplies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> MIDC Road, Satara</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-user"></i> Owner: Sandip Patil</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 P.K. Book Store. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Inquiry sent successfully!</div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <div class="modal-image" id="modalIcon">📚</div>
+                <div class="modal-details">
+                    <span class="modal-category" id="modalCategory">Category</span>
+                    <h2 id="modalTitle">Product Title</h2>
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <label>Author/Publisher</label>
+                            <span id="modalAuthor">Various</span>
+                        </div>
+                        <div class="detail-item">
+                            <label>ISBN / Code</label>
+                            <span id="modalIsbn">PK-99201</span>
+                        </div>
+                        <div class="detail-item">
+                            <label>Grade / Level</label>
+                            <span id="modalGrade">All</span>
+                        </div>
+                        <div class="detail-item">
+                            <label>Availability</label>
+                            <span id="modalStock">In Stock</span>
+                        </div>
+                    </div>
+                    <div class="pricing-box">
+                        <h4>Wholesale Pricing</h4>
+                        <ul id="modalPricing">
+                            <li><span>50+ Units:</span> <strong>30% Off</strong></li>
+                            <li><span>200+ Units:</span> <strong>40% Off</strong></li>
+                            <li><span>500+ Units:</span> <strong>Custom Quote</strong></li>
+                        </ul>
+                    </div>
+
+                    <div class="calculator-section">
+                        <h4>Quick Price Calculator</h4>
+                        <div class="qty-input-wrapper">
+                            <label for="modalQty">Quantity:</label>
+                            <input type="number" id="modalQty" value="50" min="1">
+                        </div>
+                        <div class="price-display">
+                            <span class="total-label">Estimated Total:</span>
+                            <span id="modalTotal" class="total-amount">₹0</span>
+                        </div>
+                        <p style="font-size: 0.7rem; color: var(--text-light); margin-top: 10px;">*Final pricing confirmed after inquiry</p>
+                    </div>
+
+                    <a href="order.html" class="btn btn-primary btn-block mt-50 btn-shimmer">Inquire for Bulk Order</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Modal -->
+    <div id="wishlistModal" class="modal-overlay">
+        <div class="modal-content" style="max-width: 500px;">
+            <button class="modal-close wishlist-modal-close" aria-label="Close Wishlist">&times;</button>
+            <div style="padding: 30px;">
+                <h2 style="margin-bottom: 20px; color: var(--text); font-family: var(--font-heading);">My Wishlist</h2>
+                <div id="wishlistItems" class="wishlist-items">
+                    <!-- Wishlist items injected via JS -->
+                </div>
+                <div id="emptyWishlist" class="empty-wishlist">
+                    <i class="fas fa-heart-broken" style="font-size: 3rem; margin-bottom: 15px; opacity: 0.3;"></i>
+                    <p>Your wishlist is empty</p>
+                </div>
+                <div style="margin-top: 30px;">
+                    <a href="order.html" class="btn btn-primary btn-block">Inquire for All Items</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
+

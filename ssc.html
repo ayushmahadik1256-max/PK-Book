@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharashtra SSC Board Books | P.K. Book Store</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="book-loader">
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+            <div class="book-page"></div>
+        </div>
+        <h2 class="loader-text">P.K. Book Store</h2>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="sticky">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                <div class="logo-text">
+                    <span class="logo-p">P.K.</span>
+                    <span class="logo-sub">Book Store</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="order.html">Bulk Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search products...">
+                </div>
+                <button id="wishlistToggle" class="wishlist-toggle" aria-label="View Wishlist">
+                    <i class="fas fa-heart" aria-hidden="true"></i>
+                    <span id="wishlistCount" class="wishlist-count">0</span>
+                </button>
+                <a href="order.html" class="btn btn-accent btn-shimmer">Order Now</a>
+                <button class="mobile-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="order.html">Bulk Order</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="animate-on-scroll">Maharashtra SSC Board</h1>
+            <p class="animate-on-scroll">Complete collection of Balbharati textbooks from Std 1st to 10th</p>
+        </div>
+    </header>
+
+    <!-- Category Products Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="category-info-bar animate-on-scroll">
+                <div class="info-item">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Minimum Bulk Order: 50 Sets</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-truck"></i>
+                    <span>Delivery: 3-5 Business Days</span>
+                </div>
+            </div>
+
+            <div id="category-grid" class="product-grid animate-on-scroll">
+                <!-- SSC Books will be injected here -->
+            </div>
+
+            <div class="text-center mt-50 animate-on-scroll">
+                <a href="order.html" class="btn btn-primary btn-shimmer">Inquire for Bulk Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon"><i class="fas fa-book-open-reader"></i></div>
+                        <div class="logo-text">
+                            <span class="logo-p" style="color: var(--primary);">P.K.</span>
+                            <span class="logo-sub">Book Store</span>
+                        </div>
+                    </a>
+                    <p>Maharashtra's trusted wholesale partner since 2012. Quality education materials for every student.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="order.html">Bulk Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="ssc.html">State Board Books</a></li>
+                        <li><a href="cbse.html">CBSE Books</a></li>
+                        <li><a href="stationery.html">School Stationery</a></li>
+                        <li><a href="art.html">Art Supplies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> MIDC Road, Satara</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-user"></i> Owner: Sandip Patil</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 P.K. Book Store. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div id="modalIcon" class="modal-icon">📚</div>
+                    <div id="modalCategory" class="modal-tag">Category</div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle">Product Title</h2>
+                    <p id="modalGrade" class="modal-grade">Grade Info</p>
+                    
+                    <div class="detail-list">
+                        <div class="detail-item">
+                            <span class="label">Author:</span>
+                            <span id="modalAuthor" class="value">Balbharati</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Publisher:</span>
+                            <span id="modalPublisher" class="value">State Bureau</span>
+                        </div>
+                    </div>
+
+                    <div id="bookListSection" class="book-list-section" style="display: none;">
+                        <h4>Subject-wise Books</h4>
+                        <div class="book-table-wrapper">
+                            <table class="book-table">
+                                <thead>
+                                    <tr>
+                                        <th>Subject</th>
+                                        <th>Pages</th>
+                                        <th>Price</th>
+                                        <th>Save</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="modalBookList">
+                                    <!-- Books will be injected here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="bulk-pricing">
+                        <h4>Bulk Ordering Info</h4>
+                        <ul id="modalPricing">
+                            <!-- Pricing items -->
+                        </ul>
+                    </div>
+
+                    <div class="calculator-section">
+                        <h4>Quick Price Calculator</h4>
+                        <div class="qty-input-wrapper">
+                            <label for="modalQty">Quantity:</label>
+                            <input type="number" id="modalQty" value="50" min="1">
+                        </div>
+                        <div class="price-display">
+                            <span class="total-label">Estimated Total:</span>
+                            <span id="modalTotal" class="total-amount">₹0</span>
+                        </div>
+                        <p style="font-size: 0.7rem; color: var(--text-light); margin-top: 10px;">*Final pricing confirmed after inquiry</p>
+                    </div>
+
+                    <a href="order.html" class="btn btn-primary btn-block" style="margin-top: 20px;">Place Bulk Inquiry</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .book-list-section {
+            margin: 20px 0;
+            background: rgba(0, 0, 0, 0.02);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+        }
+        .book-list-section h4 {
+            margin-bottom: 10px;
+            color: var(--primary);
+            font-size: 1rem;
+        }
+        .book-table-wrapper {
+            overflow-x: auto;
+        }
+        .book-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .book-table th, .book-table td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .book-table th {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+        .book-table td {
+            color: var(--text);
+        }
+    </style>
+
+    <!-- Wishlist Modal -->
+    <div id="wishlistModal" class="modal-overlay">
+        <div class="modal-content" style="max-width: 500px;">
+            <button class="modal-close wishlist-modal-close"><i class="fas fa-times"></i></button>
+            <div style="padding: 30px;">
+                <h2 style="margin-bottom: 20px; color: var(--text); font-family: var(--font-heading);">My Wishlist</h2>
+                <div id="wishlistItems" class="wishlist-items">
+                    <!-- Wishlist items injected via JS -->
+                </div>
+                <div id="emptyWishlist" class="empty-wishlist">
+                    <i class="fas fa-heart-broken" style="font-size: 3rem; margin-bottom: 15px; opacity: 0.3;"></i>
+                    <p>Your wishlist is empty</p>
+                </div>
+                <div style="margin-top: 30px;">
+                    <a href="order.html" class="btn btn-primary btn-block">Inquire for All Items</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="script.js"></script>
+    <script>
+        // Specific logic for SSC page
+        document.addEventListener('DOMContentLoaded', () => {
+            const sscBooks = [
+                { 
+                    id: 101, 
+                    name: "Std 1st Full Set", 
+                    pages: 450, 
+                    price: "₹450", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc1/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-01", 
+                    grade: "Std 1st", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 150, author: "Balbharati", price: "₹250" },
+                        { subject: "Science", pages: 249, author: "Balbharati", price: "₹350" },
+                        { subject: "English", pages: 120, author: "Balbharati", price: "₹200" },
+                        { subject: "Marathi", pages: 130, author: "Balbharati", price: "₹210" }
+                    ]
+                },
+                { 
+                    id: 102, 
+                    name: "Std 2nd Full Set", 
+                    pages: 480, 
+                    price: "₹480", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc2/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-02", 
+                    grade: "Std 2nd", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 160, author: "Balbharati", price: "₹260" },
+                        { subject: "Science", pages: 250, author: "Balbharati", price: "₹360" },
+                        { subject: "English", pages: 130, author: "Balbharati", price: "₹220" },
+                        { subject: "Marathi", pages: 140, author: "Balbharati", price: "₹230" }
+                    ]
+                },
+                { 
+                    id: 103, 
+                    name: "Std 3rd Full Set", 
+                    pages: 520, 
+                    price: "₹520", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc3/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-03", 
+                    grade: "Std 3rd", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 180, author: "Balbharati", price: "₹280" },
+                        { subject: "Science", pages: 260, author: "Balbharati", price: "₹380" },
+                        { subject: "English", pages: 140, author: "Balbharati", price: "₹240" },
+                        { subject: "Marathi", pages: 150, author: "Balbharati", price: "₹250" },
+                        { subject: "EVS", pages: 120, author: "Balbharati", price: "₹200" }
+                    ]
+                },
+                { 
+                    id: 104, 
+                    name: "Std 4th Full Set", 
+                    pages: 550, 
+                    price: "₹550", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc4/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-04", 
+                    grade: "Std 4th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 190, author: "Balbharati", price: "₹290" },
+                        { subject: "Science", pages: 270, author: "Balbharati", price: "₹390" },
+                        { subject: "English", pages: 150, author: "Balbharati", price: "₹250" },
+                        { subject: "Marathi", pages: 160, author: "Balbharati", price: "₹260" },
+                        { subject: "History", pages: 130, author: "Balbharati", price: "₹210" }
+                    ]
+                },
+                { 
+                    id: 105, 
+                    name: "Std 5th Full Set", 
+                    pages: 600, 
+                    price: "₹600", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc5/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-05", 
+                    grade: "Std 5th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 210, author: "Balbharati", price: "₹310" },
+                        { subject: "Science", pages: 280, author: "Balbharati", price: "₹410" },
+                        { subject: "English", pages: 160, author: "Balbharati", price: "₹270" },
+                        { subject: "Marathi", pages: 170, author: "Balbharati", price: "₹280" },
+                        { subject: "History/Civics", pages: 150, author: "Balbharati", price: "₹250" },
+                        { subject: "Geography", pages: 140, author: "Balbharati", price: "₹240" }
+                    ]
+                },
+                { 
+                    id: 106, 
+                    name: "Std 6th Full Set", 
+                    pages: 650, 
+                    price: "₹650", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc6/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-06", 
+                    grade: "Std 6th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 230, author: "Balbharati", price: "₹330" },
+                        { subject: "Science", pages: 300, author: "Balbharati", price: "₹450" },
+                        { subject: "English", pages: 180, author: "Balbharati", price: "₹290" },
+                        { subject: "Marathi", pages: 180, author: "Balbharati", price: "₹290" },
+                        { subject: "History/Civics", pages: 160, author: "Balbharati", price: "₹260" },
+                        { subject: "Geography", pages: 150, author: "Balbharati", price: "₹250" }
+                    ]
+                },
+                { 
+                    id: 107, 
+                    name: "Std 7th Full Set", 
+                    pages: 700, 
+                    price: "₹700", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc7/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-07", 
+                    grade: "Std 7th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 250, author: "Balbharati", price: "₹350" },
+                        { subject: "Science", pages: 320, author: "Balbharati", price: "₹480" },
+                        { subject: "English", pages: 190, author: "Balbharati", price: "₹310" },
+                        { subject: "Marathi", pages: 190, author: "Balbharati", price: "₹310" },
+                        { subject: "History/Civics", pages: 170, author: "Balbharati", price: "₹280" },
+                        { subject: "Geography", pages: 160, author: "Balbharati", price: "₹270" }
+                    ]
+                },
+                { 
+                    id: 108, 
+                    name: "Std 8th Full Set", 
+                    pages: 750, 
+                    price: "₹750", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc8/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-08", 
+                    grade: "Std 8th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Maths", pages: 280, author: "Balbharati", price: "₹380" },
+                        { subject: "Science", pages: 350, author: "Balbharati", price: "₹520" },
+                        { subject: "English", pages: 200, author: "Balbharati", price: "₹330" },
+                        { subject: "Marathi", pages: 200, author: "Balbharati", price: "₹330" },
+                        { subject: "History/Civics", pages: 180, author: "Balbharati", price: "₹300" },
+                        { subject: "Geography", pages: 170, author: "Balbharati", price: "₹290" }
+                    ]
+                },
+                { 
+                    id: 109, 
+                    name: "Std 9th Full Set", 
+                    pages: 850, 
+                    price: "₹850", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc9/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-09", 
+                    grade: "Std 9th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Algebra", pages: 180, author: "Balbharati", price: "₹280" },
+                        { subject: "Geometry", pages: 160, author: "Balbharati", price: "₹260" },
+                        { subject: "Science", pages: 380, author: "Balbharati", price: "₹550" },
+                        { subject: "English", pages: 220, author: "Balbharati", price: "₹350" },
+                        { subject: "Marathi", pages: 210, author: "Balbharati", price: "₹340" },
+                        { subject: "History/Civics", pages: 190, author: "Balbharati", price: "₹310" },
+                        { subject: "Geography", pages: 180, author: "Balbharati", price: "₹300" }
+                    ]
+                },
+                { 
+                    id: 110, 
+                    name: "Std 10th Full Set", 
+                    pages: 950, 
+                    price: "₹950", 
+                    icon: "📖", 
+                    image: "https://picsum.photos/seed/ssc10/800/600",
+                    category: "maha-board", 
+                    author: "Balbharati", 
+                    publisher: "Maharashtra Bureau", 
+                    isbn: "SSC-10", 
+                    grade: "Std 10th", 
+                    pricing: [{qty: "50+ Sets", discount: "25% Off"}],
+                    books: [
+                        { subject: "Algebra", pages: 200, author: "Balbharati", price: "₹300" },
+                        { subject: "Geometry", pages: 180, author: "Balbharati", price: "₹280" },
+                        { subject: "Science 1", pages: 220, author: "Balbharati", price: "₹320" },
+                        { subject: "Science 2", pages: 210, author: "Balbharati", price: "₹310" },
+                        { subject: "English", pages: 240, author: "Balbharati", price: "₹380" },
+                        { subject: "Marathi", pages: 230, author: "Balbharati", price: "₹370" },
+                        { subject: "History/Civics", pages: 200, author: "Balbharati", price: "₹320" },
+                        { subject: "Geography", pages: 190, author: "Balbharati", price: "₹310" }
+                    ]
+                }
+            ];
+            window.allCategoryProducts = sscBooks;
+
+            const grid = document.getElementById('category-grid');
+            const productModal = document.getElementById('productModal');
+            const modalClose = document.querySelector('.modal-close');
+
+            function openSscModal(book) {
+                if (!productModal) return;
+                
+                document.getElementById('modalIcon').innerText = book.icon;
+                document.getElementById('modalCategory').innerText = "SSC Board";
+                document.getElementById('modalTitle').innerText = book.name;
+                document.getElementById('modalAuthor').innerText = book.author;
+                document.getElementById('modalPublisher').innerText = book.publisher;
+                document.getElementById('modalGrade').innerText = book.grade;
+                
+                // Handle Book List
+                const bookListSection = document.getElementById('bookListSection');
+                const modalBookList = document.getElementById('modalBookList');
+                
+                if (book.books && book.books.length > 0) {
+                    bookListSection.style.display = 'block';
+                    modalBookList.innerHTML = '';
+                    book.books.forEach((item, index) => {
+                        const tr = document.createElement('tr');
+                        const subItemId = `${book.id}-sub-${index}`;
+                        const isSubWishlisted = window.wishlist ? window.wishlist.includes(subItemId) : false;
+                        tr.innerHTML = `
+                            <td>${item.subject}</td>
+                            <td>${item.pages}</td>
+                            <td>${item.price}</td>
+                            <td>
+                                <button class="wishlist-btn-small ${isSubWishlisted ? 'active' : ''}" data-id="${subItemId}" onclick="event.stopPropagation(); window.toggleWishlist('${subItemId}', {name: '${item.subject} (${book.name})', category: 'ssc', image: ''})">
+                                    <i class="${isSubWishlisted ? 'fas' : 'far'} fa-heart"></i>
+                                </button>
+                            </td>
+                        `;
+                        modalBookList.appendChild(tr);
+                    });
+                } else {
+                    bookListSection.style.display = 'none';
+                }
+
+                const pricingList = document.getElementById('modalPricing');
+                pricingList.innerHTML = '';
+                
+                // Normalize pricing for calculator
+                let normalizedPricing = [];
+                if (book.pricing && book.pricing.length > 0) {
+                    book.pricing.forEach(p => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<span>${p.qty}:</span> <strong>${p.discount}</strong>`;
+                        pricingList.appendChild(li);
+                        
+                        // Try to parse for calculator
+                        const qty = parseInt(p.qty) || 50;
+                        const discount = parseInt(p.discount) || 25;
+                        normalizedPricing.push({ qty, discount });
+                    });
+                } else {
+                    // Default pricing if missing
+                    normalizedPricing = [{ qty: 50, discount: 25 }, { qty: 200, discount: 35 }, { qty: 500, discount: 45 }];
+                    normalizedPricing.forEach(p => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<span>${p.qty}+ Sets:</span> <strong>${p.discount}% Off</strong>`;
+                        pricingList.appendChild(li);
+                    });
+                }
+
+                if (window.initModalCalculator) {
+                    const calcData = {
+                        ...book,
+                        basePrice: parseInt(book.price.toString().replace('₹', '')) || 800,
+                        pricing: normalizedPricing
+                    };
+                    window.initModalCalculator(calcData);
+                }
+
+                productModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            if (modalClose) {
+                modalClose.addEventListener('click', () => {
+                    productModal.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            }
+
+            function renderSscBooks(searchQuery = '') {
+                if (!grid) return;
+                grid.innerHTML = '';
+                
+                let filtered = sscBooks;
+                if (searchQuery) {
+                    const query = searchQuery.toLowerCase();
+                    filtered = sscBooks.filter(book => 
+                        book.name.toLowerCase().includes(query) || 
+                        book.grade.toLowerCase().includes(query)
+                    );
+                }
+
+                filtered.forEach(book => {
+                    const card = document.createElement('div');
+                    card.className = 'product-card';
+                    const isWishlisted = window.wishlist ? window.wishlist.includes(book.id) : false;
+                    card.innerHTML = `
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <button class="wishlist-btn ${isWishlisted ? 'active' : ''}" data-id="${book.id}">
+                                    <i class="${isWishlisted ? 'fas' : 'far'} fa-heart"></i>
+                                </button>
+                                <div class="icon">${book.icon}</div>
+                                <span class="category">SSC Board</span>
+                                <h4>${book.name}</h4>
+                                <p>${book.pages} Pages | ${book.price}</p>
+                                <div class="click-hint">Click for Details</div>
+                            </div>
+                            <div class="card-back">
+                                <h4>Bulk Details</h4>
+                                <p>Full set for ${book.grade}</p>
+                                <div class="bulk-info">Min 50 Sets</div>
+                                <p style="margin-top: 20px; font-size: 0.8rem;">*Wholesale Price: Call Us</p>
+                            </div>
+                        </div>
+                    `;
+                    card.addEventListener('click', (e) => {
+                        if (e.target.closest('.wishlist-btn')) {
+                            if (window.toggleWishlist) window.toggleWishlist(book.id);
+                            return;
+                        }
+                        openSscModal(book);
+                    });
+                    grid.appendChild(card);
+                });
+            }
+
+            // Listen for search event from script.js
+            window.addEventListener('pk-search', (e) => {
+                renderSscBooks(e.detail);
+            });
+
+            // Initial render
+            renderSscBooks();
+        });
+    </script>
+</body>
+</html>
